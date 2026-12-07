@@ -10,7 +10,7 @@ const routes = {
 } as const;
 
 export default {
-  fetch(request: Request) {
+  async fetch(request: Request) {
     const expected = Buffer.from(process.env.SHIFO_NEON_GATEWAY_KEY ?? '');
     const supplied = Buffer.from(request.headers.get('x-shifo-key') ?? '');
     if (!expected.length || supplied.length !== expected.length || !timingSafeEqual(supplied, expected)) {
@@ -23,10 +23,13 @@ export default {
     }
 
     const route = routes[pathname as keyof typeof routes];
-    if (request.method !== route.method) {
-      return new Response(null, { status: 405, headers: { Allow: route.method } });
+    const head = request.method === 'HEAD' && route.method === 'GET';
+    if (!head && request.method !== route.method) {
+      const allow = route.method === 'GET' ? 'GET, HEAD' : route.method;
+      return new Response(null, { status: 405, headers: { Allow: allow } });
     }
 
-    return route.handle(request);
+    const response = await route.handle(request);
+    return head ? new Response(null, { status: response.status, headers: response.headers }) : response;
   },
 };
