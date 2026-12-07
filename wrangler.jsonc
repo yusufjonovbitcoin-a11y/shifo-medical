@@ -9,6 +9,9 @@
     "binding": "ASSETS"
   },
   "images": { "binding": "IMAGES" },
+  "vars": {
+    "NEON_SHIFO_API_URL": "https://br-jolly-recipe-bhntunhn-shifoapi.compute.c-10.eu-central-1.aws.neon.tech/"
+  },
   "routes": [
     { "pattern": "shifokorlda.uz/*", "zone_name": "shifokorlda.uz" },
     { "pattern": "www.shifokorlda.uz/*", "zone_name": "shifokorlda.uz" }
