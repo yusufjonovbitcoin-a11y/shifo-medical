@@ -15,7 +15,7 @@ export async function StructuredData({ locale }: StructuredDataProps) {
     "description": locale === 'uz' 
       ? "Samarqanddagi zamonaviy tibbiy markaz. 50+ turdagi operatsiyalar, yuqori malakali mutaxassislar va ilg'or texnologiyalar."
       : "Современный медицинский центр в Самарканде. Более 50 видов операций, высококвалифицированные специалисты и передовые технологии.",
-    "url": "https://shifokor-lda.uz",
+    "url": "https://www.shifokorlda.uz",
     "telephone": ["+998662353344", "+998662350713"],
     "email": "info@shifokor-lda.uz",
     "address": {
@@ -93,8 +93,8 @@ export async function StructuredData({ locale }: StructuredDataProps) {
     "@type": "MedicalOrganization",
     "name": "SHIFOKOR-LDA Medical Center",
     "alternateName": "SHIFOKOR-LDA",
-    "url": "https://shifokor-lda.uz",
-    "logo": "https://shifokor-lda.uz/images/lobaratoriya/shifokor-logo.jpg.png",
+    "url": "https://www.shifokorlda.uz",
+    "logo": "https://www.shifokorlda.uz/images/lobaratoriya/shifokor-logo.jpg.png",
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+998662353344",
@@ -188,7 +188,7 @@ export async function StructuredData({ locale }: StructuredDataProps) {
         "@type": "ListItem",
         "position": 1,
         "name": locale === 'uz' ? "Bosh sahifa" : "Главная",
-        "item": `https://shifokor-lda.uz/${locale}`
+        "item": `https://www.shifokorlda.uz/${locale}`
       }
     ]
   };

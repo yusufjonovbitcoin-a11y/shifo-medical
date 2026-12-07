@@ -81,10 +81,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           "физиотерапия"
         ],
     alternates: {
-      canonical: `https://shifokor-lda.uz/${locale}`,
+      canonical: `https://www.shifokorlda.uz/${locale}`,
       languages: {
-        'uz': 'https://shifokor-lda.uz/uz',
-        'ru': 'https://shifokor-lda.uz/ru',
+        'uz': 'https://www.shifokorlda.uz/uz',
+        'ru': 'https://www.shifokorlda.uz/ru',
       },
     },
     openGraph: {
@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: isUz
         ? "Samarqanddagi zamonaviy tibbiy markaz. 50+ turdagi operatsiyalar, yuqori malakali mutaxassislar va ilg'or texnologiyalar."
         : "Современный медицинский центр в Самарканде. Более 50 видов операций, высококвалифицированные специалисты и передовые технологии.",
-      url: `https://shifokor-lda.uz/${locale}`,
+      url: `https://www.shifokorlda.uz/${locale}`,
       siteName: 'SHIFOKOR-LDA Medical Center',
       locale: locale === 'uz' ? 'uz_UZ' : 'ru_RU',
       alternateLocale: locale === 'uz' ? 'ru_RU' : 'uz_UZ',

@@ -3,6 +3,10 @@ import { NextResponse } from 'next/server';
 export const runtime = 'nodejs';
 
 export async function GET(req: Request) {
+  if (process.env.NODE_ENV === 'production') {
+    return new NextResponse(null, { status: 404 });
+  }
+
   // Barcha environment variable'larni tekshirish
   const envVars = {
     // Telegram

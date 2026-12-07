@@ -1,5 +1,4 @@
 import { NextResponse } from 'next/server';
-import { BetaAnalyticsDataClient } from '@google-analytics/data';
 
 export async function GET() {
   try {
@@ -23,7 +22,9 @@ export async function GET() {
     }
 
     // Initialize the Analytics Data API client
+    const { BetaAnalyticsDataClient } = await import('@google-analytics/data');
     const analyticsDataClient = new BetaAnalyticsDataClient({
+      fallback: true,
       credentials: JSON.parse(process.env.GOOGLE_ANALYTICS_CREDENTIALS)
     });
 

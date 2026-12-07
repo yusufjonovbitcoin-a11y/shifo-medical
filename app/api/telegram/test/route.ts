@@ -4,6 +4,10 @@ import { NextResponse } from 'next/server';
 export const runtime = 'nodejs';
 
 export async function GET(req: Request) {
+  if (process.env.NODE_ENV === 'production') {
+    return new NextResponse(null, { status: 404 });
+  }
+
   try {
     const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
     const TELEGRAM_CHAT_IDS = process.env.TELEGRAM_CHAT_ID;

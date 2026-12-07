@@ -15,7 +15,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://shifokor-lda.uz'),
+  metadataBase: new URL('https://www.shifokorlda.uz'),
   title: {
     default: "SHIFOKOR-LDA | Медицинский Центр - Самарканд",
     template: "%s | SHIFOKOR-LDA"
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'uz_UZ',
     alternateLocale: ['ru_RU'],
-    url: 'https://shifokor-lda.uz',
+    url: 'https://www.shifokorlda.uz',
     siteName: 'SHIFOKOR-LDA Medical Center',
     title: 'SHIFOKOR-LDA | Медицинский Центр - Самарканд',
     description: 'Современный медицинский центр в Самарканде. Более 50 видов операций, высококвалифицированные специалисты и передовые технологии.',
@@ -77,10 +77,10 @@ export const metadata: Metadata = {
     images: ['/images/lobaratoriya/shifokor-logo.jpg.png'],
   },
   alternates: {
-    canonical: 'https://shifokor-lda.uz',
+    canonical: 'https://www.shifokorlda.uz',
     languages: {
-      'uz': 'https://shifokor-lda.uz/uz',
-      'ru': 'https://shifokor-lda.uz/ru',
+      'uz': 'https://www.shifokorlda.uz/uz',
+      'ru': 'https://www.shifokorlda.uz/ru',
     },
   },
   icons: {

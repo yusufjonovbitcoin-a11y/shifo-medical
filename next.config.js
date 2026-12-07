@@ -39,6 +39,14 @@ const nextConfig = {
 
   // Power-saving optimizations
   poweredByHeader: false,
+  async redirects() {
+    return [{
+      source: '/:path*',
+      has: [{ type: 'host', value: 'shifokorlda.uz' }],
+      destination: 'https://www.shifokorlda.uz/:path*',
+      permanent: true,
+    }];
+  },
 }
 
 const createNextIntlPlugin = require('next-intl/plugin');

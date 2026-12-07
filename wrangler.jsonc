@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "shifo-medical",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-07",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "images": { "binding": "IMAGES" },
+  "routes": [
+    { "pattern": "shifokorlda.uz/*", "zone_name": "shifokorlda.uz" },
+    { "pattern": "www.shifokorlda.uz/*", "zone_name": "shifokorlda.uz" }
+  ],
+  "workers_dev": true,
+  "preview_urls": false
+}
